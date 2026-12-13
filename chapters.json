@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Fault-Tolerant Computer System Design: start here",
+    "file": "start.md",
+    "part": ""
+  },
+  {
+    "title": "1. From component faults to dependable services",
+    "file": "chapters/01.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "2. Architecture follows the service that must survive",
+    "file": "chapters/02.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "3. Keeping parallel computations recoverable",
+    "file": "chapters/03.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "4. What historical fault-tolerant machines teach",
+    "file": "chapters/04.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "5. Measuring dependability in real and modeled systems",
+    "file": "chapters/05.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "6. Estimating reliability from elements and recovery behavior",
+    "file": "chapters/06.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "7. Keep software faults from becoming service failures",
+    "file": "chapters/07.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "8. Infer failed units from imperfect test reports",
+    "file": "chapters/08.md",
+    "part": "Chapters"
+  }
+]

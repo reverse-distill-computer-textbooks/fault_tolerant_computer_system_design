@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 170" role="img" aria-labelledby="t d">
+<title id="t">Three parts of handling a fault</title><desc id="d">Observe symptoms, infer candidates, and choose a safe recovery action only if evidence supports it.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#146c62"/></marker></defs>
+<rect width="680" height="170" rx="12" fill="#edf8f6"/>
+<g fill="#fff" stroke="#146c62"><rect x="21" y="37" width="170" height="62" rx="8"/><rect x="255" y="37" width="170" height="62" rx="8"/><rect x="490" y="37" width="170" height="62" rx="8"/></g>
+<g fill="none" stroke="#146c62" stroke-width="3" marker-end="url(#a)"><path d="M191 68h62"/><path d="M425 68h63"/></g>
+<g fill="#103e39" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle"><text x="106" y="74">Observe reports</text><text x="340" y="74">Infer candidates</text><text x="575" y="74">Choose recovery</text><text x="340" y="135">Ambiguous reports may call for another observation.</text></g></svg>
